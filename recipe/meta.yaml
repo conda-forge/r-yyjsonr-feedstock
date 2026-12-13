@@ -3,7 +3,7 @@
 
 package:
   name: r-yyjsonr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ca2c68e0c1589e536bb76aac8235a75d90bde82e32e3367a321a12731fa48b8e
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
